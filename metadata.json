@@ -1,0 +1,7 @@
+{
+  "name": "Search-Enhanced AI Assistant",
+  "description": "A powerful AI assistant using Gemini 3 Flash with Google Search grounding and deep reasoning capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
